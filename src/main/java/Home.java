@@ -3,23 +3,19 @@ import java.awt.EventQueue;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
-import javax.swing.BoxLayout;
 import javax.swing.ImageIcon;
 
-import java.awt.GridBagLayout;
 import java.awt.BorderLayout;
 import javax.swing.JLabel;
 import javax.swing.JButton;
 import java.awt.GridLayout;
 import java.awt.Image;
-import java.io.File;
 import java.net.URL;
 import java.util.ArrayList;
 
 import javax.swing.SwingConstants;
 import java.awt.Color;
 import javax.swing.JTextArea;
-import javax.swing.border.CompoundBorder;
 import javax.swing.border.LineBorder;
 
 import com.sun.tools.javac.Main;
